@@ -30,7 +30,7 @@ with full move validation, check and checkmate.
 
 ## Stack
 
-[![Stack](https://skillicons.dev/icons?i=dotnet,cs,c,cpp,python,js,ts,react,php,mysql,docker,kafka,githubactions,linux,git&perline=13)](https://skillicons.dev)
+[![Stack](https://skillicons.dev/icons?i=dotnet,cs,c,cpp,python,js,ts,mysql,docker,kafka,githubactions,linux,git&perline=13)](https://skillicons.dev)
 
 <p align="center">
   <img height="150" src="https://github-readme-stats.vercel.app/api?username=GalloFrancesco04&show_icons=true&hide_border=true&theme=transparent&hide=issues&include_all_commits=true" />
